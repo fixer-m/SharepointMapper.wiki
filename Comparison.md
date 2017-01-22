@@ -1,4 +1,6 @@
-Differences with other projects:  
+## Comparison
+
+Shmapper vs other Sharepoint mappers:  
 
 1. Shmapper uses CSOM. Unlike SSOM you can use it any PC, not where Sharepoint installed.  
 2. Shmapper uses [Camlex.Net](https://camlex.codeplex.com) to build CAML queries. Best CAML builder, hands down.  
