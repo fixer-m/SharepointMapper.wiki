@@ -1,8 +1,9 @@
-Differences with other projects:
-1. Shmapper uses CSOM. Unlike SSOM you can use it any PC, not where Sharepoint installed.
-2. Shmapper uses [Camlex.Net](https://camlex.codeplex.com) to build CAML queries. Best CAML builder, hands down.
-3. Shmapper supports LINQ to mapped entities.
-4. Shmapper uses attribute-based simple mapping.
+Differences with other projects:  
+
+1. Shmapper uses CSOM. Unlike SSOM you can use it any PC, not where Sharepoint installed.  
+2. Shmapper uses [Camlex.Net](https://camlex.codeplex.com) to build CAML queries. Best CAML builder, hands down.  
+3. Shmapper supports LINQ to mapped entities.  
+4. Shmapper uses attribute-based simple mapping.  
 
 Here is list with similar projects: 
 * [Shmapper](https://github.com/fixer-m/SharepointMapper) - Alive, 2017 / CSOM / LINQ-to-CAML
