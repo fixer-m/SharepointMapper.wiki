@@ -22,9 +22,9 @@ To map complex data types, use second parameter of SharepointField:
 BindData.LookupId - to map LookupId of field  
 BindData.LookupValue - to map LookupValue of field  
 ```csharp
-[SharepointField("Customer", BindData.LookupId)]
+[SharepointField("Customer", MapData.LookupId)]
 public int CustomerId { get; set; }
 
-[SharepointField("Customer", BindData.LookupValue)]
+[SharepointField("Customer", MapData.LookupValue)]
 public string CustomerName { get; set; }
 ```
