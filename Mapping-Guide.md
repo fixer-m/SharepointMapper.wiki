@@ -11,26 +11,26 @@ public class SpProduct : ISharepointItem
 {
     [SharepointField("ID")]
     public int Id { get; set; }
-	
-	[SharepointField("CustomerTitleEn")]
+
+    [SharepointField("CustomerTitleEn")]
     public string Title { get; set; }
-	
-	[SharepointField("RankStatus")]
+
+    [SharepointField("RankStatus")]
     public int? Rank { get; set; }
 
     [SharepointField("CustomerCreated")]
     public DateTime? Created { get; set; }
-	
-	[SharepointField("NumericInfo")]
+
+    [SharepointField("NumericInfo")]
     public double? SomeNumeric { get; set; }
 
-	[SharepointField("YesNoColumn")]
+    [SharepointField("YesNoColumn")]
     public bool? YesNoInfo { get; set; }
-	
+
     [SharepointField("Author", MapData.LookupId)]
     public int AuthorId { get; set; }
-	
-	[SharepointField("Author", MapData.LookupValue)]
+
+    [SharepointField("Author", MapData.LookupValue)]
     public string Author { get; set; }
 }
 ```
